@@ -1,0 +1,4 @@
+CREATE TABLE u (id INTEGER, name TEXT, age INTEGER)
+CREATE INDEX idx_age ON u (age)
+INSERT INTO u VALUES (1, 'A', 30)
+.explain SELECT * FROM u WHERE age = 30 AND name = 'A'

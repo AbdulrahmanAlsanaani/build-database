@@ -1,0 +1,5 @@
+OK
+OK
+OK
+OK
+SEARCH TABLE t USING INDEX idx_a (a=1) FILTER (b=10)

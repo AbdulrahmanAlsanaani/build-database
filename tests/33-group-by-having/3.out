@@ -1,0 +1,3 @@
+dept|MIN(name)|MAX(name)
+eng|alice|bob
+hr|carol|carol

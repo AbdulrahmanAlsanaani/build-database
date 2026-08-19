@@ -1,0 +1,3 @@
+OK
+OK
+IndexScan(o, idx_uid) Filter(status='paid')  COST=14.02

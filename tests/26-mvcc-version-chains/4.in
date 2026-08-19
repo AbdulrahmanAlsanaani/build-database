@@ -1,0 +1,6 @@
+BEGIN 1
+WRITE 1 k v1
+READ 1 k
+WRITE 1 k v2
+READ 1 k
+ABORT 1

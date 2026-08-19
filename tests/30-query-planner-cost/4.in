@@ -1,0 +1,3 @@
+STATS o 1024
+INDEX o uid
+QUERY SELECT * FROM o WHERE uid = 7 AND status = 'paid'

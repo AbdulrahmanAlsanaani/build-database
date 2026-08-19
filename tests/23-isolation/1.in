@@ -1,0 +1,7 @@
+CREATE TABLE acct (id INTEGER, balance INTEGER)
+INSERT INTO acct VALUES (1, 1000)
+SNAPSHOT
+UPDATE acct SET balance = 500 WHERE id = 1
+SELECT balance FROM acct WHERE id = 1
+SNAPSHOT RELEASE
+SELECT balance FROM acct WHERE id = 1

@@ -1,0 +1,146 @@
+{
+  "course": "build-database",
+  "language": "python",
+  "language_id": 71,
+  "entrypoint": "main.py",
+  "version": 1,
+  "content_hash": "477a0de9bbe38b49",
+  "lessons": [
+    {
+      "slug": "sql-tokenizer",
+      "tests_hash": "8fd0415a5c1c"
+    },
+    {
+      "slug": "create-table",
+      "tests_hash": "2f8ecc10ed34"
+    },
+    {
+      "slug": "insert-into",
+      "tests_hash": "57d2d247bb74"
+    },
+    {
+      "slug": "select-where",
+      "tests_hash": "6bdda5b2c4cd"
+    },
+    {
+      "slug": "row-storage",
+      "tests_hash": "bca1fb73f4eb"
+    },
+    {
+      "slug": "table-scan",
+      "tests_hash": "adc50e5a86f0"
+    },
+    {
+      "slug": "where-eval",
+      "tests_hash": "3f1d3429f46f"
+    },
+    {
+      "slug": "update-delete",
+      "tests_hash": "68966332905c"
+    },
+    {
+      "slug": "binary-search",
+      "tests_hash": "1801605d48ef"
+    },
+    {
+      "slug": "btree-nodes",
+      "tests_hash": "6ebe692eee98"
+    },
+    {
+      "slug": "btree-search",
+      "tests_hash": "8efe004f14b5"
+    },
+    {
+      "slug": "btree-insert",
+      "tests_hash": "991f7ccdbf7d"
+    },
+    {
+      "slug": "btree-delete",
+      "tests_hash": "9f2b53927970"
+    },
+    {
+      "slug": "slotted-pages",
+      "tests_hash": "0cf8763166ca"
+    },
+    {
+      "slug": "page-cache",
+      "tests_hash": "35f0ca25cd57"
+    },
+    {
+      "slug": "overflow-pages",
+      "tests_hash": "9ffda6a95ba1"
+    },
+    {
+      "slug": "disk-serialization",
+      "tests_hash": "62c9576b0c60"
+    },
+    {
+      "slug": "wal-basics",
+      "tests_hash": "9da423b23623"
+    },
+    {
+      "slug": "crash-recovery",
+      "tests_hash": "b1dd46bb835a"
+    },
+    {
+      "slug": "checkpointing",
+      "tests_hash": "09e37ad72a15"
+    },
+    {
+      "slug": "fsync-durability",
+      "tests_hash": "e3b79dcf13e4"
+    },
+    {
+      "slug": "begin-commit-rollback",
+      "tests_hash": "39b4aed7710d"
+    },
+    {
+      "slug": "isolation",
+      "tests_hash": "4c98d0d2dee1"
+    },
+    {
+      "slug": "atomicity",
+      "tests_hash": "950c4b672b81"
+    },
+    {
+      "slug": "locking",
+      "tests_hash": "6ec40b8ff547"
+    },
+    {
+      "slug": "mvcc-version-chains",
+      "tests_hash": "efde5f1d9daf"
+    },
+    {
+      "slug": "scan-vs-index",
+      "tests_hash": "2411654ee7f0"
+    },
+    {
+      "slug": "create-index",
+      "tests_hash": "82f75222f232"
+    },
+    {
+      "slug": "multi-col-where",
+      "tests_hash": "745689d7294f"
+    },
+    {
+      "slug": "query-planner-cost",
+      "tests_hash": "79db38269d09"
+    },
+    {
+      "slug": "order-by-limit",
+      "tests_hash": "a6320f8bca3f"
+    },
+    {
+      "slug": "aggregates",
+      "tests_hash": "ad67c8b3a9db"
+    },
+    {
+      "slug": "group-by-having",
+      "tests_hash": "0590f9f5a62f"
+    },
+    {
+      "slug": "join-algorithms",
+      "tests_hash": "1ca5bc409148"
+    }
+  ]
+}

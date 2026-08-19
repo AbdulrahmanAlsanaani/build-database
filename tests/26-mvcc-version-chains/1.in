@@ -1,0 +1,4 @@
+BEGIN 1
+WRITE 1 x A
+READ 1 x
+COMMIT 1

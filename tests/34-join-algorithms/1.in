@@ -1,0 +1,7 @@
+TABLE A id,name
+ROW A 1|alice
+ROW A 2|bob
+TABLE B aid,score
+ROW B 1|99
+ROW B 2|88
+JOIN NL A.id = B.aid

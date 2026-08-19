@@ -1,0 +1,3 @@
+OK
+OK
+IndexScan(users, idx_id)  COST=13

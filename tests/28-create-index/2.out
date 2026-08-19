@@ -1,0 +1,7 @@
+OK
+OK
+OK
+OK
+x
+1
+SEARCH TABLE t USING INDEX idx_x (x=1)

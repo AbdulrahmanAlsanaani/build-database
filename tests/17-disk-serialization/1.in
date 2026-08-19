@@ -1,0 +1,5 @@
+CREATE TABLE t (id INTEGER, name TEXT)
+INSERT INTO t VALUES (1, 'Alice')
+INSERT INTO t VALUES (2, 'Bob')
+.count t
+DB PAGES

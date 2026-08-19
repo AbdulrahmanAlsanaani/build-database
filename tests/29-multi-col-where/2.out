@@ -1,0 +1,4 @@
+OK
+OK
+OK
+SEARCH TABLE u USING INDEX idx_age (age=30) FILTER (name='A')

@@ -1,0 +1,4 @@
+CREATE TABLE users (id INTEGER, name TEXT)
+INSERT INTO users VALUES (1, 'A')
+INSERT INTO users VALUES (2, 'B')
+.explain SELECT * FROM users WHERE rowid = 5

@@ -1,0 +1,3 @@
+PAGE NEW
+PAGE INSERT k1 hello
+PAGE GET k1

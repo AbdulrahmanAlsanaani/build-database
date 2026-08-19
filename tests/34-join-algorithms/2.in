@@ -1,0 +1,8 @@
+TABLE U id
+ROW U 1
+ROW U 2
+TABLE O uid,price
+ROW O 1|10
+ROW O 1|20
+ROW O 2|30
+JOIN HASH U.id = O.uid

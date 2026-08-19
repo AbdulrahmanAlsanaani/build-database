@@ -1,0 +1,3 @@
+CREATE TABLE t (id INTEGER, k TEXT)
+INSERT INTO t VALUES (1, 'x')
+.explain SELECT * FROM t WHERE id = 1 AND k = 'x'

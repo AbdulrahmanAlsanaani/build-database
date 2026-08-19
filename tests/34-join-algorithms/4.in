@@ -1,0 +1,7 @@
+TABLE A x
+ROW A 1
+ROW A 2
+TABLE B y
+ROW B 3
+ROW B 4
+JOIN NL A.x = B.y

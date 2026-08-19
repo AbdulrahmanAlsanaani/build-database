@@ -1,0 +1,5 @@
+TABLE p dept,name
+ROW p eng|alice
+ROW p eng|bob
+ROW p hr|carol
+QUERY SELECT dept,MIN(name),MAX(name) FROM p GROUP BY dept

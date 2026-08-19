@@ -1,0 +1,4 @@
+LOCK users SHARED
+LOCK STATUS users
+UNLOCK users
+LOCK STATUS users

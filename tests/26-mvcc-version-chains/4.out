@@ -1,0 +1,6 @@
+BEGIN 1
+OK
+v1
+OK
+v2
+ABORT 1

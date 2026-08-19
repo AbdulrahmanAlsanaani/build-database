@@ -1,0 +1,3 @@
+PRAGMA sync = NORMAL
+PRAGMA sync = FULL
+PRAGMA sync = OFF

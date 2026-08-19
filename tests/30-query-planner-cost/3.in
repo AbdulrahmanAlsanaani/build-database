@@ -1,0 +1,2 @@
+STATS orders 50000
+QUERY SELECT * FROM orders WHERE total = 100

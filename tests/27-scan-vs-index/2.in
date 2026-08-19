@@ -1,0 +1,2 @@
+CREATE TABLE users (id INTEGER, name TEXT)
+.explain SELECT * FROM users WHERE name = 'Alice'

@@ -1,0 +1,3 @@
+OK
+OK
+SCAN TABLE t FILTER (id=1 AND k='x')
